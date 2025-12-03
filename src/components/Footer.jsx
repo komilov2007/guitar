@@ -1,6 +1,6 @@
 // Footer.jsx
 import React from 'react';
-import Logo from '../img/Logo.png';
+import Logo from '../img/logo.png';
 import Tel from '../img/tel.png';
 
 import {
